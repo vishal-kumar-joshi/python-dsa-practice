@@ -1,0 +1,6 @@
+class Solution:
+    def plusOne(self, digits: list[int]) -> list[int]:
+        a = "".join(map(str, digits))
+        total = int(a) + 1
+        result = [int(r) for r in str(total)]
+        return result
